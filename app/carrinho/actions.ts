@@ -10,7 +10,8 @@ export type OrderResult =
 const MESSAGES: Record<string, string> = {
   NOME_INVALIDO: "Informe seu nome.",
   TELEFONE_INVALIDO: "Informe um telefone com DDD.",
-  ITENS_INVALIDOS: "O carrinho tem itens inválidos.",
+  ITENS_INVALIDOS: "O carrinho tem itens inválidos ou mais de 10 unidades do mesmo item.",
+  MUITOS_PEDIDOS: "Há muitos pedidos em aberto agora. Aguarde alguns minutos ou fale com a loja pelo WhatsApp.",
   SEM_ESTOQUE: "Algum item acabou de ser vendido ou não tem mais a quantidade pedida. Atualize o carrinho e tente de novo.",
 };
 
